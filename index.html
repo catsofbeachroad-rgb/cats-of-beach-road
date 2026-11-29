@@ -96,7 +96,7 @@
   .hero-logo{flex:0 0 auto; width:min(340px,40%); height:auto; filter:drop-shadow(0 12px 28px rgba(43,42,51,.12))}
   .hero-text{flex:1 1 auto; min-width:0}
   .hero h1{font-size:clamp(2rem,4.4vw,3.2rem); margin:0}
-  .hero .lede{font-size:1.15rem; color:var(--muted); margin:18px 0 26px; max-width:46ch}
+  .hero .lede{font-size:1.15rem; color:var(--muted); margin:18px 0 26px; max-width:46ch; white-space:pre-line}
   .hero-ctas{display:flex; gap:12px; flex-wrap:wrap; justify-content:flex-start}
   .stats{display:flex; gap:26px; margin-top:28px; flex-wrap:wrap; justify-content:flex-start}
   .stat .n{font-family:var(--font-display); font-weight:700; font-size:1.7rem}
@@ -160,7 +160,7 @@
   .faq summary::-webkit-details-marker{display:none}
   .faq summary::after{content:"+"; color:var(--primary); font-weight:700; font-size:1.4rem; line-height:1; flex:0 0 auto}
   .faq details[open] summary::after{content:"\2013"}
-  .faq .faq-a{padding:0 20px 18px; color:var(--muted); margin:0}
+  .faq .faq-a{padding:0 20px 18px; color:var(--muted); margin:0; white-space:pre-line}
   .latest-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:18px}
   .post{background:var(--surface); border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow-sm); text-decoration:none; color:inherit; display:flex; flex-direction:column}
   a.post:hover{transform:translateY(-2px); transition:transform .15s ease}
@@ -173,7 +173,7 @@
 
   .feed-band{display:grid; grid-template-columns:1.6fr .9fr; gap:28px; align-items:center; background:color-mix(in srgb,var(--accent) 10%, var(--surface)); border-radius:var(--radius-lg); padding:30px 34px}
   .feed-band h2{font-size:clamp(1.5rem,3vw,2rem)}
-  .feed-text p{color:var(--muted); margin:10px 0}
+  .feed-text p{color:var(--muted); margin:10px 0; white-space:pre-line}
   .feed-band .pack{display:flex; flex-wrap:wrap; gap:8px; margin:14px 0}
   .feed-band .pack span{background:var(--surface); border-radius:999px; padding:5px 12px; font-size:.86rem; font-weight:600}
   .feed-cta{text-align:center; background:var(--surface); border-radius:var(--radius); padding:24px; box-shadow:var(--shadow-sm)}
@@ -248,7 +248,7 @@
   .opt{background:var(--surface); border-radius:var(--radius); padding:20px; box-shadow:var(--shadow-sm); display:flex; flex-direction:column}
   .opt h3{font-size:1.2rem}
   .opt .price{font-family:var(--font-display); font-weight:700; font-size:1.6rem; margin:8px 0}
-  .opt p{color:var(--muted); font-size:.95rem; margin:0 0 14px}
+  .opt p{color:var(--muted); font-size:.95rem; margin:0 0 14px; white-space:pre-line}
   .opt .fees{margin:12px 0 16px; display:grid; gap:5px}
   .opt .fee-row{display:flex; justify-content:space-between; align-items:baseline; font-size:.95rem; color:var(--ink)}
   .opt .fee-row b{font-weight:700; font-variant-numeric:tabular-nums}
@@ -566,45 +566,45 @@ const UI = {
   ja:{
     navCats:"猫たち", navCases:"ケース", navMoney:"お金の使い道", navVisit:"周辺案内", navSupport:"猫を支援",
     menu:"メニュー", backTop:"上に戻る", prevCats:"前へ", nextCats:"次へ", scrollDown:"猫を見る",
-    navAbout:"活動について", aboutTitle:"私たちの活動", aboutIntro:"3つのことを、続けて、オープンにやっています。",
-    navOrg:"団体について", orgTitle:"私たちについて", orgIntro:"Cats of Beach Road を誰が、なぜ運営しているか。",
+    navAbout:"活動について", aboutTitle:"私たちの活動", aboutIntro:"私たちは主に3つのことを行っています。",
+    navOrg:"団体について", orgTitle:"私たちについて", orgIntro:"",
     orgMissionT:"ミッション", orgMissionB:"ビーチロードのすべての猫が、きちんと食べ、健康で、安全に暮らせるように。そして、お金の使い道を誰もが信頼できるよう、すべてオープンに運営します。",
     orgVisionT:"ビジョン", orgVisionB:"地域の猫たちが追い払われるのではなく、ともに暮らす人たちの手で大切にされる街へ。",
     orgWhyT:"活動の意義", orgWhyB:"この猫たちは、誰かが世話をしてもしなくても、ここで暮らし続けます。継続的な餌やり、不妊手術、通院によって、子猫は減り、猫は健康になり、みんなにとって穏やかな団地になります。",
     orgName:"団地の住民有志が運営しています", orgRole:"運営", orgWhoB:"Cats of Beach Road は、この団地に住み、日頃からこの猫たちの世話をしている有志の小さなグループで運営しています。",
-    followTitle:"Instagramでフォロー", followLead:"ビーチロードの猫たちの写真や近況を、ほぼ毎日投稿します。ぜひのぞいてください。", followBtn:"フォローする",
-    latestTitle:"最近の様子", latestIntro:"群れの最近の写真と出来事。もっと見るならInstagramで。", footPrivacy:"プライバシーポリシー",
+    followTitle:"Instagramでフォロー", followLead:"ビーチロードの猫たちの写真や近況を、ぜひのぞいてください。", followBtn:"フォローする",
+    latestTitle:"最近の様子", latestIntro:"", footPrivacy:"プライバシーポリシー",
     shareLabel:"このページをシェア", shareCopied:"リンクをコピーしました。Instagramのストーリーやメッセージに貼り付けてください。",
     faqTitle:"よくある質問", faqIntro:"よく聞かれることをまとめました。",
-    faqQ1:"これは公式の団体ですか？", faqA1:"ビーチロードに住み、日頃からこの猫たちの世話をしている有志の小さなグループです。入ったお金も出たお金も、すべてこのサイトに記載して公開しています。",
-    faqQ2:"お金は何に使われますか？", faqA2:"猫たちの餌、通院、トラッカーと首輪です。原価で運営しているので、わずかな運営費のあとは、いただいたお金はすべて猫のために使います。「お金の使い道」ですべて見られます。",
-    faqQ3:"里親になれますか？", faqA3:"家庭に向いている子もいれば、団地で暮らすのがいちばん幸せな子もいます。お問い合わせフォームからご連絡いただければ、ご相談します。",
-    faqQ4:"手伝うことはできますか？", faqA4:"はい。階下の店で$3のパックを受け取って自分で餌やりを体験できますし、お手伝いについてはお問い合わせください。",
-    faqQ5:"領収書はもらえますか？", faqA5:"ご寄付ごとにHitPayから決済の確認が届きます。税控除用の正式な領収書は、チャリティ資格が必要で現状は発行できません。",
-    faqQ6:"不妊手術やマイクロチップはしていますか？", faqA6:"ほとんどの猫はマイクロチップ済みで、不妊手術は地域のプログラムで行っています。群れの健康を保ち、頭数を安定させるためです。",
-    navFeed:"餌やり体験", feedTitle:"猫に餌やり体験", feedLead:"ビーチロードの近くにいるなら、これは実際に体験できます。$3で階下の店で餌やりパックを受け取り、自分でうちの猫に餌をあげられます。", feedP1:"カリカリ", feedP2:"チャオちゅ〜る", feedP3:"袋", feedP4:"ウェットティッシュ", feedNote:"近所を訪れたときの立ち寄りにもぴったり。猫たちは餌やりに慣れていて、多くは人懐っこいです。", feedSub:"1パック", feedBtn:"餌やりパックを受け取る",
+    faqQ1:"これは公式の団体ですか？", faqA1:"日頃からこの猫たちの世話をしている有志の小さなグループです。\n入ったお金も出たお金も、すべてこのサイトに記載して公開しています。",
+    faqQ2:"お金は何に使われますか？", faqA2:"猫たちの餌、通院、発信機と首輪です。\n原価で運営しているので、わずかな運営費のあとは、いただいたお金はすべて猫のために使います。\n「お金の使い道」ですべて見られます。",
+    faqQ3:"里親になれますか？", faqA3:"家庭に向いている子もいれば、団地で暮らすのがいちばん幸せな子もいます。\nお問い合わせフォームからご連絡いただければ、ご相談します。",
+    faqQ4:"手伝うことはできますか？", faqA4:"はい。\n階下の店で$3のパックを受け取って自分で餌やりを体験できますし、お手伝いについてはお問い合わせください。",
+    faqQ5:"領収書はもらえますか？", faqA5:"ご寄付ごとにHitPayから決済の確認が届きます。\n税控除用の正式な領収書は、チャリティ資格が必要で現状は発行できません。",
+    faqQ6:"不妊手術やマイクロチップはしていますか？", faqA6:"ほとんどの猫はマイクロチップ済みで、不妊手術は地域のプログラムで行っています。\n群れの健康を保ち、頭数を安定させるためです。",
+    navFeed:"餌やり体験", feedTitle:"猫に餌やり体験", feedLead:"ビーチロードの近くにいるなら、これは実際に体験できます。\n$3で階下の店で餌やりパックを受け取り、自分でうちの猫に餌をあげられます。", feedP1:"ドライフード", feedP2:"チュール", feedP3:"袋", feedP4:"おしぼり", feedNote:"近所を訪れたときの立ち寄りにもぴったり。\n猫たちは餌やりに慣れていて、多くは人懐っこいです。", feedSub:"1パック", feedBtn:"餌やりパックを受け取る",
     heroEyebrow:"地域猫プロジェクト",
     heroTitle:"ビーチロードの猫たちを、オープンに見守る。",
-    heroLede:"団地には20匹ほどの猫がいます。餌やり、マイクロチップ、必要なときの通院まで行い、いただいたお金の使い道をすべてお見せします。",
+    heroLede:"団地には20匹ほどの猫がいます。\n餌やり、マイクロチップ、必要なときの通院まで行います。",
     heroCta1:"猫を支援", heroCta2:"猫たちを見る",
     statCats:"世話している猫", statRaised:"これまでの寄付", statCaseOne:"進行中のケース", statCaseMany:"進行中のケース",
     catsEyebrow:"うちの住人", catsTitle:"猫たちの紹介",
-    catsIntro:"どの猫にも名前、年齢、性格があります。プロフィールはシートから直接表示するので、常に最新です。",
+    catsIntro:"",
     casesEyebrow:"お金の使い道", casesTitle:"進行中のケースと更新",
     casesIntro:"本格的なケアが必要になった猫は「ケース」になります。経緯、費用、領収書、次の予定をまとめて更新します。開いてご覧ください。",
     casesEmpty:"現在進行中のケースはありません。",
     caseOpen:"進行中", caseResolved:"解決済み", readUpdate:"更新を読む", hideUpdate:"閉じる",
     raised:"集まった", goal:"目標", whatHappened:"これまでの経緯", whatCost:"かかった費用",
     total:"合計", totalEst:"合計（見込み含む）", receipt:"領収書",
-    moneyEyebrow:"完全な透明性", moneyTitle:"一円まで明朗に",
+    moneyEyebrow:"完全な透明性", moneyTitle:"お金はすべて明朗に",
     moneyIntro:"原価で運営しています。収入はまず少額で明細化された運営費を賄い、残りはすべて餌代と病院代へ。これらの数字は台帳の合計です。",
     tileRaised:"集まった額", tileSpent:"猫に使った額", tilePool:"現在のプール", legFood:"餌代", legVet:"病院代",
     moneyNote:"原価で運営しています。ドメイン・登録・印刷などの少額の運営費を先に充て、必ずここに記載します。決済手数料は、選んだ方法に応じてチェックアウトで表示します。",
     ledgerEmpty:"まだ記録はありません。最初の一件から、入ったお金も出たお金もすべてここに表示されます。",
     seeLedger:"台帳をすべて見る →",
     supportEyebrow:"手伝う", supportTitle:"支援の方法を選ぶ",
-    supportIntro:"猫たちの餌・トラッカー・病院代にあてる支援です。餌やりは世話人が行います。地元の方にはPayNowが最安、カードは誰でも使えます。手数料は支払い前に表示します。",
-    payNow:"PayNow", card:"カード", inclFee:"（手数料込み）", youChoose:"自由入力", donate:"寄付する", choose:"選ぶ",
+    supportIntro:"",
+    payNow:"PayNow", card:"カード（手数料込）", inclFee:"", youChoose:"自由入力", donate:"寄付する", choose:"選ぶ",
     visitEyebrow:"せっかくなら", visitTitle:"周辺のおすすめ",
     visitIntro:"近所に来たついでに。食事、猫の買い物、散策におすすめの場所。", getDirections:"Googleマップで開く →",
     visitTabEat:"ご飯", visitTabPet:"猫の用品", visitTabSee:"散策",
@@ -645,9 +645,9 @@ let POSTS = [
 ];
 
 const SUPPORT = [
-  {price:4.20, name:{en:"Feed a cat for a day",ja:"猫1匹を1日"}, desc:{en:"A day of food for one cat: wet food, kibble and a Ciao Churu treat. The feeders do the feeding; it's logged with receipts.",ja:"猫1匹の1日ぶんの食費（ウェットフード、カリカリ、チャオちゅ〜る）。餌やりは世話人が行い、領収書で記録します。"}},
-  {price:30, name:{en:"Feed a cat for a week",ja:"猫1匹を1週間"}, desc:{en:"A week of food for one cat, about $4.20 a day: wet food, kibble and a Ciao Churu treat. The feeders do the feeding; logged with receipts.",ja:"猫1匹の1週間ぶんの食費（1日あたり約$4.20）。ウェットフード、カリカリ、チャオちゅ〜る込み。餌やりは世話人が行い、領収書で記録します。"}},
-  {price:null, name:{en:"Add to the pool",ja:"プールに寄付"}, desc:{en:"An open donation, used for food and vet bills wherever it's needed most.",ja:"使い道を限定しない寄付。必要なところへ餌代・病院代として充てます。"}}
+  {price:4.20, name:{en:"Feed a cat for a day",ja:"猫1匹を1日"}, desc:{en:"A day of food for one cat: wet food, kibble and a Ciao Churu treat. The feeders do the feeding; it's logged with receipts.",ja:"猫1匹の1日ぶんの食費（ごはん・おやつ、チュール）。\n餌やりは世話人が行い、領収書で記録します。"}},
+  {price:30, name:{en:"Feed a cat for a week",ja:"猫1匹を1週間"}, desc:{en:"A week of food for one cat, about $4.20 a day: wet food, kibble and a Ciao Churu treat. The feeders do the feeding; logged with receipts.",ja:"猫1匹の1週間ぶんの食費（1日あたり約$4.20）。\nごはん・おやつ、チュール込み。\n餌やりは世話人が行い、領収書で記録します。"}},
+  {price:null, name:{en:"Add to the pool",ja:"プールに寄付"}, desc:{en:"An open donation, used for food and vet bills wherever it's needed most.",ja:"使い道を限定しない寄付。\n必要なところへ餌代・病院代として充てます。"}}
 ];
 
 
@@ -668,7 +668,7 @@ const DO = [
     bg:"color-mix(in srgb, var(--warn) 18%, var(--surface))", fg:"var(--warn)",
     svg:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21.5c4-3.8 6.5-7 6.5-10.5a6.5 6.5 0 1 0-13 0c0 3.5 2.5 6.7 6.5 10.5Z"/><circle cx="12" cy="11" r="2.4"/></svg>',
     title:{en:"Watch over them",ja:"見守り"},
-    text:{en:"Microchips and trackers on breakaway collars, so a cat can be found if it wanders.",ja:"マイクロチップと、外れやすい首輪のトラッカーで、迷っても見つけられるように。"}
+    text:{en:"Microchips and trackers on breakaway collars, so a cat can be found if it wanders.",ja:"マイクロチップと、外れやすい首輪の発信機で、迷っても見つけられるように。"}
   }
 ];
 
@@ -680,7 +680,11 @@ const t = k => UI[lang][k];
 const fundLabel = name => lang==="ja" ? (name+"の治療を支援") : ("Fund "+name+"'s care");
 
 function applyStatic(){
-  document.querySelectorAll("[data-i18n]").forEach(el=>{ el.textContent = t(el.dataset.i18n); });
+  document.querySelectorAll("[data-i18n]").forEach(el=>{
+    const value = t(el.dataset.i18n) || "";
+    el.textContent = value;
+    if(el.tagName === "P") el.hidden = !value;
+  });
 }
 
 function renderHero(){
@@ -805,7 +809,7 @@ function renderSupport(){
       `<div class="fees">
         <div class="fee-row"><span>${t("payNow")}</span><b class="tnum">$${(o.price*1.0065).toFixed(2)}</b></div>
         <div class="fee-row"><span>${t("card")}</span><b class="tnum">$${cardPrice(o.price).toFixed(2)}</b></div>
-        <div class="fee-note">${t("inclFee")}</div>
+        ${t("inclFee") ? `<div class="fee-note">${t("inclFee")}</div>` : ""}
       </div>`;
     return `<div class="opt">
       <h3>${tr(o.name)}</h3>

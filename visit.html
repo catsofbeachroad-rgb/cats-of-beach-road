@@ -49,7 +49,7 @@
   .dir{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:18px; box-shadow:var(--shadow-sm); display:flex; flex-direction:column}
   .dir .tag{align-self:flex-start; font-family:var(--font-display); font-weight:600; font-size:.74rem; padding:3px 10px; border-radius:999px; background:var(--surface-2); color:var(--muted); margin-bottom:10px}
   .dir h3{font-size:1.12rem}
-  .dir p{color:var(--muted); font-size:.95rem; margin:8px 0 14px}
+  .dir p{color:var(--muted); font-size:.95rem; margin:8px 0 14px; white-space:pre-line}
   .dir .dirlink{margin-top:auto; font-family:var(--font-display); font-weight:600; font-size:.95rem; color:var(--primary-strong); text-decoration:none; display:inline-flex; align-items:center; gap:6px}
   .dir .dirlink:hover{text-decoration:underline}
   footer{border-top:1px solid var(--line); margin-top:30px; padding:28px 0 46px; color:var(--muted)}
@@ -97,18 +97,18 @@ const UI = {
   ja:{ visitTitle:"周辺のおすすめ", visitIntro:"近所に来たついでに。食事、猫の買い物、散策におすすめの場所。", tabEat:"ご飯", tabPet:"猫の用品", tabSee:"散策", dir:"Googleマップで開く →", footHome:"← Cats of Beach Road に戻る" }
 };
 const SPOTS = [
-  {cat:"eat", name:"Golden Mile Food Centre", tag:{en:"Hawker",ja:"ホーカー"}, desc:{en:"Big hawker centre right on Beach Road. Cheap, with a huge variety of local food.",ja:"ビーチロード沿いの大きなホーカーセンター。安くて種類豊富なローカルフード。"}, q:"Golden Mile Food Centre Singapore"},
-  {cat:"eat", name:"Beach Road Army Market & Food Centre", tag:{en:"Hawker",ja:"ホーカー"}, desc:{en:"Army-gear stalls upstairs, a proper hawker centre below. Right in the estate.",ja:"上は払い下げ品の店、下は本格的なホーカーセンター。団地のすぐ中。"}, q:"Beach Road Market and Food Centre Singapore"},
-  {cat:"eat", name:"Kampong Glam Cafe", tag:{en:"Malay",ja:"マレー料理"}, desc:{en:"Classic Malay rice and teh tarik on Bussorah Street.",ja:"ブッソーラ通りの老舗マレー料理店。ごはんとテタレ。"}, q:"Kampong Glam Cafe Bussorah Street Singapore"},
-  {cat:"eat", name:"All Things Delicious", tag:{en:"Brunch",ja:"ブランチ"}, desc:{en:"Bakery and all-day brunch on Arab Street.",ja:"アラブ通りのベーカリー＆ブランチ。"}, q:"All Things Delicious Arab Street Singapore"},
-  {cat:"eat", name:"Earlybird", tag:{en:"Brunch",ja:"ブランチ"}, desc:{en:"Popular brunch spot; the outdoor seats are pet-friendly.",ja:"人気のブランチ店。屋外席はペット可。"}, q:"Earlybird Jalan Pinang Singapore"},
-  {cat:"pet", name:"Pet Lovers Centre (Bugis Junction)", tag:{en:"Pet shop",ja:"ペット用品"}, desc:{en:"Nearest pet store for cat food and litter, a short walk at Bugis Junction.",ja:"いちばん近いペットショップ。キャットフードや猫砂。ブギス・ジャンクション内、徒歩圏。"}, q:"Pet Lovers Centre Bugis Junction Singapore"},
-  {cat:"pet", name:"Pet Master Mega Store by CatSmart", tag:{en:"Pet shop",ja:"ペット用品"}, desc:{en:"Much bigger cat selection, further out at East Coast Park.",ja:"品揃えが豊富な大型店。少し離れたイーストコースト・パーク。"}, q:"Pet Master Mega Store CatSmart East Coast Park Singapore"},
-  {cat:"see", name:"Kampong Glam & Haji Lane", tag:{en:"Explore",ja:"散策"}, desc:{en:"Historic Malay quarter with murals, boutiques and the golden Sultan Mosque.",ja:"壁画やブティック、黄金のサルタンモスクがある歴史あるマレー人街。"}, q:"Kampong Glam Singapore"},
-  {cat:"see", name:"Bussorah Street", tag:{en:"Heritage",ja:"歴史"}, desc:{en:"Palm-lined pedestrian street with a classic Sultan Mosque view.",ja:"ヤシ並木の歩行者天国。サルタンモスクが望める。"}, q:"Bussorah Street Singapore"},
+  {cat:"eat", name:"Golden Mile Food Centre", tag:{en:"Hawker",ja:"ホーカー"}, desc:{en:"Big hawker centre right on Beach Road. Cheap, with a huge variety of local food.",ja:"ビーチロード沿いの大きなホーカーセンター。\n安くて種類豊富な地元料理。"}, q:"Golden Mile Food Centre Singapore"},
+  {cat:"eat", name:"Beach Road Army Market & Food Centre", tag:{en:"Hawker",ja:"ホーカー"}, desc:{en:"Army-gear stalls upstairs, a proper hawker centre below. Right in the estate.",ja:"上は払い下げ品の店、下は本格的なホーカーセンター。"}, q:"Beach Road Market and Food Centre Singapore"},
+  {cat:"eat", name:"Kampong Glam Cafe", tag:{en:"Malay",ja:"マレー料理"}, desc:{en:"Classic Malay rice and teh tarik on Bussorah Street.",ja:"ブッソーラ通りの老舗マレー料理店。\nごはんとテタレ。"}, q:"Kampong Glam Cafe Bussorah Street Singapore"},
+  {cat:"eat", name:"All Things Delicious", tag:{en:"Brunch",ja:"朝食"}, desc:{en:"Bakery and all-day brunch on Arab Street.",ja:"アラブ通りのパン屋と朝食。"}, q:"All Things Delicious Arab Street Singapore"},
+  {cat:"eat", name:"Earlybird", tag:{en:"Brunch",ja:"朝食"}, desc:{en:"Popular brunch spot; the outdoor seats are pet-friendly.",ja:"人気の朝食店。\n屋外席はペット可。"}, q:"Earlybird Jalan Pinang Singapore"},
+  {cat:"pet", name:"Pet Lovers Centre (Bugis Junction)", tag:{en:"Pet shop",ja:"ペット用品"}, desc:{en:"Nearest pet store for cat food and litter, a short walk at Bugis Junction.",ja:"いちばん近いペットショップ。\n猫のごはんや猫砂。\nブギス・ジャンクション内、徒歩圏。"}, q:"Pet Lovers Centre Bugis Junction Singapore"},
+  {cat:"pet", name:"Pet Master Mega Store by CatSmart", tag:{en:"Pet shop",ja:"ペット用品"}, desc:{en:"Much bigger cat selection, further out at East Coast Park.",ja:"品揃えが豊富な大型店。\n少し離れたイーストコースト・パーク。"}, q:"Pet Master Mega Store CatSmart East Coast Park Singapore"},
+  {cat:"see", name:"Kampong Glam & Haji Lane", tag:{en:"Explore",ja:"散策"}, desc:{en:"Historic Malay quarter with murals, boutiques and the golden Sultan Mosque.",ja:"壁画や雑貨店、黄金のサルタンモスクがある歴史あるマレー人街。"}, q:"Kampong Glam Singapore"},
+  {cat:"see", name:"Bussorah Street", tag:{en:"Heritage",ja:"歴史"}, desc:{en:"Palm-lined pedestrian street with a classic Sultan Mosque view.",ja:"ヤシ並木の歩行者天国。\nサルタンモスクが望める。"}, q:"Bussorah Street Singapore"},
   {cat:"see", name:"Hajjah Fatimah Mosque", tag:{en:"Heritage",ja:"歴史"}, desc:{en:"A graceful national-monument mosque just off Beach Road.",ja:"ビーチロードのすぐそばにある、国家記念物の優美なモスク。"}, q:"Hajjah Fatimah Mosque Singapore"},
-  {cat:"see", name:"The Projector", tag:{en:"Film",ja:"映画"}, desc:{en:"Beloved indie cinema at Golden Mile Tower, a short stroll down Beach Road.",ja:"ゴールデンマイル・タワーの人気インディー映画館。ビーチロードを少し歩いた先。"}, q:"The Projector Golden Mile Tower Singapore"},
-  {cat:"see", name:"Raffles Hotel", tag:{en:"Heritage",ja:"歴史"}, desc:{en:"Singapore's grand colonial landmark and a national monument.",ja:"シンガポールを代表するコロニアル建築、国家記念物。"}, q:"Raffles Hotel Singapore"}
+  {cat:"see", name:"The Projector", tag:{en:"Film",ja:"映画"}, desc:{en:"Beloved indie cinema at Golden Mile Tower, a short stroll down Beach Road.",ja:"ゴールデンマイル・タワーの人気ミニシアター。\nビーチロードを少し歩いた先。"}, q:"The Projector Golden Mile Tower Singapore"},
+  {cat:"see", name:"Raffles Hotel", tag:{en:"Heritage",ja:"歴史"}, desc:{en:"Singapore's grand colonial landmark and a national monument.",ja:"シンガポールを代表する植民地時代の洋風建築、国家記念物。"}, q:"Raffles Hotel Singapore"}
 ];
 
 let lang = "en", visitCat = "eat";
